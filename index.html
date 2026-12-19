@@ -51,6 +51,7 @@ h3.subhead{font-size:1.48rem;color:var(--deep);margin:1.55rem 0 .5rem}
 .media-external a,.media-source{display:inline-block;margin:5px 0}
 @media(max-width:730px){.case-split{grid-template-columns:1fr}}
 @media(max-width:520px){.comparison-grid{grid-template-columns:1fr}}
+.tldr{margin:0 0 46px;background:var(--white);border:1px solid var(--line);border-top:4px solid var(--ox);border-radius:4px;padding:clamp(18px,3.4vw,30px)}.tldr h2{font:700 .85rem var(--sans);color:var(--ox);letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px}.tldr dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 30px;margin:0}.tldr dt{font:1.2rem var(--serif);color:var(--deep);margin-bottom:4px}.tldr dd{margin:0;font-size:.97rem;line-height:1.55}@media(max-width:730px){.tldr dl{grid-template-columns:1fr}}
 </style>
   <!-- Visitor analytics (GoatCounter): dashboard at https://zoebaumrind.goatcounter.com -->
   <script data-goatcounter="https://zoebaumrind.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -70,6 +71,16 @@ h3.subhead{font-size:1.48rem;color:var(--deep);margin:1.55rem 0 .5rem}
 <figure class="frame"><blockquote>“Did you watch it?”<br>“I saw the clips.”</blockquote><figcaption>An answer I hear a lot lately.</figcaption></figure>
 </header>
 
+<section class="tldr" aria-labelledby="tldr-title">
+<h2 id="tldr-title">The short version</h2>
+<dl>
+<div><dt>The question</dt><dd>When fans keep up with a show through clips instead of full episodes, what are those clips actually worth to an entertainment brand?</dd></div>
+<div><dt>What I found</dt><dd>Fans, especially Gen Z, move across platforms to follow what they love, and the clip itself makes a big difference. Two Shorts from the same <em>Hot Ones</em> episode drew 8,993 and 346,861 views.</dd></div>
+<div><dt>What I’d recommend</dt><dd>Treat clips as their own product with their own scorecard. I’d run an SNL pilot that judges each clip on its job: earning revenue, bringing fans back, getting shared, or driving episode starts.</dd></div>
+<div><dt>What I did</dt><dd>Reviewed published research, collected and paired public YouTube data for 19 Shorts and 6 full episodes, built this interactive page, and designed the brand test.</dd></div>
+</dl>
+</section>
+
 <section id="journey" class="chapter" aria-labelledby="journey-title">
 <h2 id="journey-title">I still feel like a fan</h2>
 <div class="editorial">
@@ -82,7 +93,7 @@ h3.subhead{font-size:1.48rem;color:var(--deep);margin:1.55rem 0 .5rem}
 <section id="evidence" class="chapter" aria-labelledby="evidence-title">
 <h2 id="evidence-title">How people keep up</h2>
 <div class="editorial">
-<p>Deloitte found that <strong>71% of Gen Z fans</strong> said their fandom often led them across platforms, compared with <strong>55% of fans overall</strong>. And <strong>44% of all fans</strong> said they discover content on social media and go somewhere else to watch, listen to, or buy the full version. That’s self-reported behavior across several kinds of entertainment. It gives a sense of how easily a fan’s experience can outgrow any one platform.</p>
+<p>Deloitte found that <strong>71% of Gen Z fans</strong> said their fandom often led them across platforms, compared with <strong>55% of fans overall</strong>. And <strong>44% of all fans</strong> said they discover content on social media and go somewhere else to watch, listen to, or buy the full version. For a lot of fans, and most younger ones, following a show no longer happens in one place.</p>
 <p>There’s also a reason to take the shorter experience seriously on its own. In YouTube and Ipsos’s 2023 research, <strong>54% of online adults aged 18–44</strong> said they’d prefer a creator’s breakdown of a major event to the event itself. A breakdown is different from a sketch, but I recognize the impulse. Sometimes the version that fits into your day is the version you actually want. <a href="#research-notes">Research notes and sources</a></p>
 </div>
 </section>
@@ -96,7 +107,7 @@ h3.subhead{font-size:1.48rem;color:var(--deep);margin:1.55rem 0 .5rem}
 
 <details class="evidence-note" id="attention">
 <summary>Related evidence · How differently can two clips from the same episode perform?</summary>
-<p class="summary-text"><em>Hot Ones</em> is one publisher’s example. Two official Shorts tied to Julia Garner’s episode drew <strong>8,993 and 346,861 public views</strong> in the same collection snapshot. That gives an editor a reason to look at the cut, the timing, and the distribution. The snapshot gives us no way to isolate which of those mattered or tell what viewers did next.</p>
+<p class="summary-text"><em>Hot Ones</em> is one publisher’s example. Two official Shorts tied to Julia Garner’s episode drew <strong>8,993 and 346,861 public views</strong> in the same collection snapshot. Same guest, same week, and one drew more than 38 times the views of the other. The cut, the timing, and the distribution all matter, even if one snapshot can’t say which mattered most.</p>
 <div class="sheet">
 <div class="filters"><label>Series<select id="series"><option value="all">Both series</option><option>Hot Ones</option><option>Hot Ones Versus</option></select></label><label class="episode-select">Episode<select id="episode"></select></label><label>Short publish date<select id="timing"><option value="all">Any timing</option><option value="before">Before release day</option><option value="release">On release day</option><option value="after">After release day</option></select></label></div>
 <div class="chart-meta"><h3 id="plot-title"></h3><div class="legend"><span><i class="swatch full-color"></i>Full episode</span><span><i class="swatch clip-color"></i>Short</span></div></div>
@@ -113,21 +124,21 @@ h3.subhead{font-size:1.48rem;color:var(--deep);margin:1.55rem 0 .5rem}
 <div class="editorial">
 <p>A song can be great for seven seconds on TikTok and still feel underwhelming when you hear the whole thing. A trailer can sell you on a tone the movie barely has. A podcast clip can make a two-hour conversation sound like it’s all fights. Those cuts can do a great job of getting attention and still set the wrong expectation for what comes next.</p>
 <p>I’m more interested in what happens <em>before</em> the edit. If the sharpest line keeps getting the most reach, I can imagine a producer pushing for more confrontation in the next interview. If the social team needs a scene that works with no setup, there’s a temptation to write for that moment from the start. A catchy hook or a strong payoff can make the whole thing better. I’d worry when the moment meant for the feed starts deciding what happens in the rest of the work.</p>
-<p>Halsey said in 2022 that their label wanted a viral TikTok moment before releasing a song. That’s pressure around a release. Nick Polak and Julian Schaap got closer to the creative question by interviewing 20 professional musicians and songwriters. Some saw a commercial reason to shape music for platforms, and the people interviewed differed in how far they’d go. That’s enough to take the pressure seriously. Whether it makes the work worse depends on what changes and what gets lost.</p>
+<p>Halsey said in 2022 that their label wanted a viral TikTok moment before releasing a song. That’s pressure around a release. Nick Polak and Julian Schaap got closer to the creative question by interviewing 20 professional musicians and songwriters. Some saw a commercial reason to shape music for platforms, and the people interviewed differed in how far they’d go. The pressure is real. The question for a brand is whether it’s making the work better or just easier to clip.</p>
 </div>
 <p class="section-note small"><a href="https://journals.sagepub.com/doi/10.1177/14614448241243095">Polak and Schaap, “Write, record, optimize?”</a> · <a href="https://www.newyorker.com/magazine/2022/10/10/gayle-and-the-rise-of-meta-pop">The New Yorker on TikTok pressure and pop</a></p>
 </section>
 
 <section id="strategy" class="chapter" aria-labelledby="strategy-title">
 <h2 id="strategy-title">What I’d tell an entertainment brand</h2>
-<div class="editorial"><p>Say someone watches SNL sketches every week and never subscribes to Peacock. NBCUniversal could still earn ad revenue on eligible clips or keep a recurring character familiar between seasons. That person could also introduce a friend to the show or later show up to a live event. Those are different kinds of value. The platform may keep part of the revenue and much of the audience data, and a meme can travel without anyone knowing where it came from. I’d judge each clip by the part it plays in keeping the show in people’s lives and check what the company can actually see or earn.</p></div>
+<div class="editorial"><p>Say someone watches SNL sketches every week and never subscribes to Peacock. NBCUniversal could still earn ad revenue on eligible clips or keep a recurring character familiar between seasons. That person could also introduce a friend to the show or later show up to a live event. Those are different kinds of value. The platform may keep part of the revenue and much of the audience data, and a meme can travel without anyone knowing where it came from. My recommendation: judge each clip by the job it does in keeping the show in people’s lives, and measure it on what the company can actually see or earn.</p></div>
 <h3 class="subhead">Three ways people can have a relationship with the same show</h3>
-<p class="lead">Someone can watch the full finale, keep up through clips the following week, and send a sketch to a friend either time. I’d use these as behaviors to investigate. A show’s public numbers don’t tell us how big each group is or where they overlap.</p>
+<p class="lead">Someone can watch the full finale, keep up through clips the following week, and send a sketch to a friend either time. Each one calls for a different kind of clip and a different measure of success.</p>
 <div class="split"><div class="choices" id="behavior-choices" role="group" aria-label="Audience behavior"></div><div class="sheet panel" id="behavior-panel" aria-live="polite"></div></div>
 <h3 class="subhead">What would you ask the clip to do?</h3>
 <p class="lead"><strong>Proposed brand tests.</strong> Choose an objective to see what to cut, where to publish it, how to judge the result, and what to watch for.</p>
 <div class="split"><div class="choices" id="strategy-choices" role="group" aria-label="Brand objective"></div><div class="sheet panel" id="strategy-panel" aria-live="polite"></div></div>
-<div class="editorial closer"><p>I’d run a short SNL pilot with standalone sketches and episode promos. Compare each with similar posts from the same account and keep the results apart: clip revenue after editing and promotion costs where it’s visible, repeat clip viewing, brand-linked sharing, and qualified episode starts where they can be attributed. If the sketches pay for themselves or keep fans coming back, that gives the team a reason to keep making them even if the promos drive more starts. If one sketch takes off, I’d use that to decide what to test next in distribution. I’d want more evidence before using it to tell a writer how to write the next sketch.</p></div>
+<div class="editorial closer"><p>I’d run a short SNL pilot with standalone sketches and episode promos. Compare each with similar posts from the same account and keep the results apart: clip revenue after editing and promotion costs where it’s visible, repeat clip viewing, brand-linked sharing, and qualified episode starts where they can be attributed. If the sketches pay for themselves or keep fans coming back, that gives the team a reason to keep making them even if the promos drive more starts. If one sketch takes off, that tells the social team what to test next. It shouldn’t be what tells a writer how to write the next sketch.</p></div>
 </section>
 
 <section id="methods" class="chapter notes" aria-labelledby="methods-title">
@@ -245,13 +256,13 @@ get('download').addEventListener('click', () => {
 });
 const journeys = [
   {label:'Keep up through clips',title:'You come back for the next sketch',intro:'You know who Domingo is and catch the next sketch when it pops up. You can feel like an SNL fan even in weeks when you skip the broadcast.',
-    facts:[['Potential brand value','An ongoing connection to the show, its cast, or a recurring character.'],['What to track','Returning clip viewers and repeat engagement across several releases. These show repeat behavior, while stronger claims about loyalty need more evidence.']]},
+    facts:[['Potential brand value','An ongoing connection to the show, its cast, or a recurring character.'],['What to track','Returning clip viewers and repeat engagement across several releases. Repeat viewing across releases is the clearest public sign that clips are building a habit.']]},
   {label:'Send it or talk about it',title:'The clip becomes part of a conversation',intro:'You send the Reel to the friend who always gets the reference. The next day you’re both quoting it.',
     facts:[['Potential brand value','Viewers bring the show into conversations the brand didn’t start.'],['What to track','Shares or sends where available, plus a review of comments and remixes for whether people recognize the show or mainly repeat the joke.']]},
   {label:'Watch the full episode',title:'The clip makes you curious about the rest',intro:'You want to see what else happened that week and follow a link to the episode.',
     facts:[['Potential brand value','An opportunity for additional viewing.'],['What to track','Attributable episode starts and qualified watch time where the platform supports tracking.']]},
   {label:'Move on',title:'One laugh, then back to scrolling',intro:'You enjoy the bit in the moment and keep going.',
-    facts:[['Potential brand value','Brief exposure that may amount to very little.'],['What to track','Engaged views and, if available, brand-search activity as a signal of follow-up interest. A play alone tells you little about what stuck.']]}
+    facts:[['Potential brand value','Brief exposure. On its own, it’s the weakest outcome.'],['What to track','Engaged views and, if available, brand-search activity as a signal of follow-up interest. A play alone tells you little about what stuck.']]}
 ];
 
 const behaviors = [
